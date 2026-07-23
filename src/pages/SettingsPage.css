@@ -1,0 +1,81 @@
+.settings-page {
+  max-width: 32rem;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.settings-page h1 {
+  margin: 0 0 1.5rem;
+}
+
+.settings-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.settings-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+}
+
+.settings-field--inline {
+  flex-direction: row;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.settings-field label {
+  font-weight: 600;
+}
+
+.settings-field input[type='text'],
+.settings-field input[type='email'],
+.settings-field select {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 0.375rem;
+  font: inherit;
+}
+
+.settings-field input[aria-invalid='true'],
+.settings-field input[aria-invalid='true']:focus {
+  border-color: #dc2626;
+  outline-color: #dc2626;
+}
+
+.settings-error {
+  margin: 0;
+  color: #dc2626;
+  font-size: 0.875rem;
+}
+
+.settings-success {
+  margin: 0 0 1rem;
+  padding: 0.75rem 1rem;
+  border-radius: 0.375rem;
+  background: #ecfdf5;
+  color: #047857;
+}
+
+.settings-form button[type='submit'] {
+  align-self: flex-start;
+  padding: 0.625rem 1.25rem;
+  border: none;
+  border-radius: 0.375rem;
+  background: #2563eb;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+.settings-form button[type='submit']:disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.settings-form button[type='submit']:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
